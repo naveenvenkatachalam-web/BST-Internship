@@ -54,26 +54,6 @@ Thiranex-Internship/
 └── Task1_Data_Cleaning.csv     # Cleaned dataset
 
 
-## Task 2: Predictive Modeling Using Machine Learning
-**Goal:** Predict whether a reviewer recommends British Airways (yes/no).
-
-| Item | Details |
-|---|---|
-| Data | Cleaned Task 1 dataset (2,498 reviews), 80/20 train-test split |
-| Features | TF-IDF of review text, seat type, traveller type, stars, review length |
-| Models | Logistic Regression, Decision Tree, Random Forest |
-| Evaluation | Accuracy, ROC-AUC, confusion matrix, ROC curves |
-
-| Model | Accuracy | AUC |
-|---|---|---|
-| Logistic Regression | 0.878 | 0.946 |
-| Decision Tree | 0.786 | 0.788 |
-| Random Forest | 0.868 | 0.928 |
-
-Baseline (always guess "no"): 0.648. **Best model: Logistic Regression.**
-
-The model detects "no" reviews better (recall 0.95) than "yes" reviews (recall 0.74).
-Notebook: `Task2_Predictive_Modeling.ipynb`
 ```
 
 ## How to Run
