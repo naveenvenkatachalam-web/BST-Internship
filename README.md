@@ -1,4 +1,4 @@
-# Thiranex Data Science Internship: Tasks 1, 2 and 3
+# BST Data Science Internship: Tasks 1, 2 and 3
 
 **Intern:** Naveen
 **Domain:** Data Science (virtual internship)
@@ -168,4 +168,4 @@ The notebook calculates these from the data (Section 11):
 
 ## Author
 **Naveen**
-Data Science Intern, Thiranex
+Data Science Intern, BST
